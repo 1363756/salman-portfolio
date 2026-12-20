@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Salman Bashir | Personal Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080808;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
+
+header {
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #222;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: #aaa;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+.hero {
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 70px 10%;
+}
+
+.hero small {
+    color: #c9a96e;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 8vw, 75px);
+    margin: 15px 0;
+    line-height: 1.1;
+}
+
+.hero h1 span {
+    color: #c9a96e;
+}
+
+.hero p {
+    color: #aaa;
+    max-width: 600px;
+    font-size: 17px;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 12px 25px;
+    border: 1px solid #c9a96e;
+    color: #c9a96e;
+    text-decoration: none;
+    width: fit-content;
+}
+
+section {
+    padding: 65px 10%;
+    border-top: 1px solid #222;
+}
+
+h2 {
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+h2 span {
+    color: #c9a96e;
+}
+
+.content {
+    color: #aaa;
+    max-width: 750px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #141414;
+    border: 1px solid #292929;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+.card h3 {
+    color: #c9a96e;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #aaa;
+}
+
+footer {
+    text-align: center;
+    padding: 35px 15px;
+    color: #777;
+    border-top: 1px solid #222;
+}
+
+footer a {
+    color: #c9a96e;
+    text-decoration: none;
+}
+
+@media(max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 8px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">SALMAN.</div>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#interests">Interests</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <small>WELCOME TO MY PERSONAL WEBSITE</small>
+
+    <h1>Salman <span>Bashir.</span></h1>
+
+    <p>
+        Future Telecom Engineer | AI Enthusiast |
+        Programmer | Networking Explorer
+    </p>
+
+    <a href="#about" class="button">Discover More</a>
+</div>
+
+<section id="about">
+    <h2>About <span>Me</span></h2>
+
+    <div class="content">
+        <p>
+            My name is Salman Ibrahim Bashir. I am a Nigerian
+            Telecommunications Engineering student at Bayero
+            University, Kano.
+        </p>
+
+        <br>
+
+        <p>
+            I am passionate about technology, innovation and
+            understanding how the digital world works. I enjoy
+            exploring new ideas, developing my technical skills
+            and learning how technology can solve real-world problems.
+        </p>
+
+        <br>
+
+        <p>
+            My journey is focused on continuous learning,
+            independent thinking and building something meaningful
+            through technology.
+        </p>
+    </div>
+</section>
+
+<section>
+    <h2>Education & <span>Journey</span></h2>
+
+    <div class="card">
+        <h3>Bayero University, Kano</h3>
+        <p>Telecommunications Engineering</p>
+        <p>Completed Level 1 — Progressing to Level 2.</p>
+    </div>
+</section>
+
+<section id="interests">
+    <h2>My <span>Interests</span></h2>
+
+    <div class="grid">
+        <div class="card">
+            <h3>Artificial Intelligence</h3>
+            <p>Exploring AI technologies and intelligent systems.</p>
+        </div>
+
+        <div class="card">
+            <h3>Programming</h3>
+            <p>Learning to build software and digital solutions.</p>
+        </div>
+
+        <div class="card">
+            <h3>Networking</h3>
+            <p>Understanding computer networks and connectivity.</p>
+        </div>
+
+        <div class="card">
+            <h3>Telecommunications</h3>
+            <p>Exploring communication systems and technologies.</p>
+        </div>
+
+        <div class="card">
+            <h3>Entrepreneurship</h3>
+            <p>Developing ideas that can become useful businesses.</p>
+        </div>
+
+        <div class="card">
+            <h3>Automotive Technology</h3>
+            <p>Learning about vehicles, engines and engineering.</p>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects & <span>Experiments</span></h2>
+
+    <div class="content">
+        <p>
+            This section will showcase my future projects,
+            programming experiments, AI explorations and
+            telecommunications-related work as I develop my skills.
+        </p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Get In <span>Touch</span></h2>
+
+    <div class="content">
+        <p>Interested in technology, collaboration or connecting?</p>
+
+        <p style="margin-top:15px;">
+            Email:
+            <a href="mailto:bashirsalman918@gmail.com"
+               style="color:#c9a96e;">
+               bashirsalman918@gmail.com
+            </a>
+        </p>
+
+        <p style="margin-top:10px;">
+            Instagram:
+            <a href="https://www.instagram.com/king_paris000/"
+               target="_blank"
+               style="color:#c9a96e;">
+               @king_paris000
+            </a>
+        </p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Salman Ibrahim Bashir. All rights reserved.</p>
+    <p>Built with curiosity and ambition.</p>
+</footer>
+
+</body>
+</html>
